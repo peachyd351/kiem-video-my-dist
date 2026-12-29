@@ -1,14 +1,12 @@
 {
- "version": "1.0.6",
+ "version": "1.0.7",
  "date": "2026-12-29",
  "nen": 1,
  "notes": [
-  "Chọn thư mục Drive: tool tự nhận file rar và file đăng, báo ngay chỗ thiếu",
-  "Nút Xuất: file đăng đã bỏ video lỗi và folder video đạt, chọn được chỗ lưu",
-  "Gom mọi video lỗi vào một chỗ, lọc và xoá theo loại lỗi",
-  "Giao diện gọn, Muse chạy ẩn"
+  "Xoá không đụng file gốc, thêm nút Dọn sạch",
+  "Nhận thư mục nhiều folder con, nhiều rar, nhiều Excel"
  ],
- "ma": "ma-1.0.6.zip",
- "sha256": "0909bfc1ccac59a3424137515cf7d9aaf48f766028558572aaf9e97046d0b4e7",
+ "ma": "ma-1.0.7.zip",
+ "sha256": "b51b63902b3a18e30fac06a8d6f96aa0296066aa7e5525b976d20215568cdb60",
  "bo_cai": "https://github.com/peachyd351/kiem-video-my-dist/releases/latest"
 }
