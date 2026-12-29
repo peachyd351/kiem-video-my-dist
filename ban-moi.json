@@ -1,11 +1,15 @@
 {
- "version": "1.0.0",
+ "version": "1.0.1",
  "date": "2026-12-29",
  "nen": 1,
  "notes": [
-  "Bản đầu tiên"
+  "Nhanh hơn khoảng 8 lần: một tài khoản Muse soi 150–200 video một phút",
+  "Lọc video AI bị thiếu tay chân, nửa người, nhân đôi",
+  "Tự cài Google Drive nếu máy chưa có",
+  "Trang Hồ sơ Muse, nhập danh sách tài khoản và mã mời, phân trang",
+  "Tắt tool mở lại là tự cập nhật"
  ],
- "ma": "ma-1.0.0.zip",
- "sha256": "2b78dc8dbf3f80afa9676d14d80c4862d5c5a1b787417f02ba8c696fb34e94c4",
+ "ma": "ma-1.0.1.zip",
+ "sha256": "ab88ac3aa5f084e503351e7b65c7d9657437dcadf8aff1bed83476cf7665f100",
  "bo_cai": "https://github.com/peachyd351/kiem-video-my-dist/releases/latest"
 }
