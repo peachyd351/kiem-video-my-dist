@@ -1,13 +1,13 @@
 {
- "version": "1.0.9",
+ "version": "1.0.10",
  "date": "2026-12-30",
  "nen": 1,
  "notes": [
-  "Bộ lọc AI chặt hơn: soi 20 khung hình, thêm một lượt chỉ săn lỗi hình",
-  "Các tiêu chí khác cũng siết chặt, video Đạt cũ được soi lại khi bấm Kiểm tra",
-  "Mở tool là tự kiểm bản mới, có màn hình chờ và báo rõ nếu không cập nhật được"
+  "Lọc nhẹ tay hơn: chỉ giữ video lỗi rõ, nghi ngờ thì cho Đạt",
+  "Không còn báo oan vì góc quay, trang phục",
+  "Kiểm nhanh hơn bản trước"
  ],
- "ma": "ma-1.0.9.zip",
- "sha256": "c3568ef7f2b06e1f6d5a6d3c580ae72c4915a7527fcc736cec1a127870ff243d",
+ "ma": "ma-1.0.10.zip",
+ "sha256": "950d413b84554e0f65757bd2175872aa1000628fa64541a3893acdcb815f1a6c",
  "bo_cai": "https://github.com/peachyd351/kiem-video-my-dist/releases/latest"
 }
