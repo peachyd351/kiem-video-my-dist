@@ -1,12 +1,12 @@
 {
- "version": "1.0.7",
- "date": "2026-12-29",
+ "version": "1.0.8",
+ "date": "2026-12-30",
  "nen": 1,
  "notes": [
-  "Xoá không đụng file gốc, thêm nút Dọn sạch",
-  "Nhận thư mục nhiều folder con, nhiều rar, nhiều Excel"
+  "Xoá được mọi video: đạt, lỗi hay chưa soi, kể cả lúc tool đang kiểm",
+  "Không cần tick: nút Xoá hết áp dụng cho nhóm đang xem"
  ],
- "ma": "ma-1.0.7.zip",
- "sha256": "b51b63902b3a18e30fac06a8d6f96aa0296066aa7e5525b976d20215568cdb60",
+ "ma": "ma-1.0.8.zip",
+ "sha256": "94f1366eed2dc95728abcaf5341286fb4cd35ce89c23404fc4e8ffd6b96cbda9",
  "bo_cai": "https://github.com/peachyd351/kiem-video-my-dist/releases/latest"
 }
