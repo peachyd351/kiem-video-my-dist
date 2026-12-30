@@ -1,12 +1,13 @@
 {
- "version": "1.0.8",
+ "version": "1.0.9",
  "date": "2026-12-30",
  "nen": 1,
  "notes": [
-  "Xoá được mọi video: đạt, lỗi hay chưa soi, kể cả lúc tool đang kiểm",
-  "Không cần tick: nút Xoá hết áp dụng cho nhóm đang xem"
+  "Bộ lọc AI chặt hơn: soi 20 khung hình, thêm một lượt chỉ săn lỗi hình",
+  "Các tiêu chí khác cũng siết chặt, video Đạt cũ được soi lại khi bấm Kiểm tra",
+  "Mở tool là tự kiểm bản mới, có màn hình chờ và báo rõ nếu không cập nhật được"
  ],
- "ma": "ma-1.0.8.zip",
- "sha256": "94f1366eed2dc95728abcaf5341286fb4cd35ce89c23404fc4e8ffd6b96cbda9",
+ "ma": "ma-1.0.9.zip",
+ "sha256": "c3568ef7f2b06e1f6d5a6d3c580ae72c4915a7527fcc736cec1a127870ff243d",
  "bo_cai": "https://github.com/peachyd351/kiem-video-my-dist/releases/latest"
 }
